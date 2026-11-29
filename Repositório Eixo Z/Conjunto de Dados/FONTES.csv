@@ -1,0 +1,10 @@
+arquivo_entrada,provedor,conteudo,doi_ou_url,tratamento
+SOM e Ciclos.xlsx,WDC-SILSO,"Número total mensal de manchas solares, versão 2.0",https://www.sidc.be/SILSO/datafiles,Médias mensais e alisamento fornecido na fonte; janeiro de 1750 a julho de 2026.
+SHD.xlsx,WDC-SILSO; estação solar de Uccle,Número mensal de manchas por hemisfério,https://www.sidc.be/SILSO/monthlyhemisphericplot,"Colunas norte e sul calibradas, médias e alisadas na fonte; julho de 1950 a abril de 2026."
+SHE.xlsx,Veronig et al. (2021),Série hemisférica estendida,https://doi.org/10.1051/0004-6361/202141195,"Colunas norte e sul, médias e alisadas; maio de 1874 a outubro de 2020."
+SRA.xlsx; Segmentos originais SRA.csv,Usoskin et al. (2025),Reconstrução anual do primeiro milênio AEC,https://doi.org/10.1051/0004-6361/202555148,Estimativas centrais; conversão para ano astronômico e verificação do PCHIP.
+SRA.xlsx; Segmentos originais SRA.csv,Usoskin et al. (2026),Reconstrução anual do primeiro milênio EC,https://doi.org/10.1051/0004-6361/202659038,Estimativas centrais originais e verificação do PCHIP.
+SRA.xlsx; Segmentos originais SRA.csv,Usoskin et al. (2021),Reconstrução anual de 971 a 1899 EC,https://doi.org/10.1051/0004-6361/202140711,Estimativas centrais originais e verificação do PCHIP.
+SRD.xlsx,Wu et al. (2018),Atividade solar reconstruída em nove milênios,https://doi.org/10.1051/0004-6361/201731892,Estimativas centrais decadais de grupos de manchas; centros temporais fornecidos preservados.
+de440.bsp; de441_part-1.bsp; de441_part-2.bsp,JPL/NASA; Park et al. (2021),Efemérides planetárias e lunares DE440/DE441,https://doi.org/10.3847/1538-3881/abd414,Download de todos os kernels: https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/
+SAM.txt,David Hathaway; Solar Cycle Science,Áreas de manchas solares,https://solarcyclescience.com/solarcycle.html,Áreas por rotação de Carrington em 50 faixas de latitude; não utilizado pelas análises do eixo Z.
