@@ -1,0 +1,51 @@
+﻿grandeza;janela;parâmetro;n;r_Pearson;p_Pearson_deslocamento_MC999;rho_Spearman;p_Spearman_deslocamento_MC999
+am_rms_5a35;Ciclo completo;Amplitude;24;-0,498512184747108;0,004;-0,440869565217391;0,045
+am_rms_5a35;Ciclo completo;Duração do ciclo;24;0,366244505372114;0,211;0,248749734082169;0,294
+am_rms_5a35;Ciclo completo;Duração do mínimo;24;0,423408985726996;0,056;0,328695652173913;0,178
+am_rms_5a35;Ciclo completo;Duração de MinPre;24;0,132913300435583;0,247;0,0504347826086957;0,688
+am_rms_5a35;Ciclo completo;Duração da ascensão;24;0,23897310659169;0,108;0,333913043478261;0,047
+am_rms_5a35;Ciclo completo;Duração do máximo;24;0,174616672721165;0,414;0,0556521739130435;0,729
+am_rms_5a35;Ciclo completo;Duração do declínio;24;0,10853050743839;0,476;0,128695652173913;0,395
+am_rms_5a35;Ciclo completo;Duração de MinPos;24;-0,0385206950157705;0,894;-0,110434782608696;0,642
+am_rms_5a35;Ciclo completo;Velocidade de ascensão;24;-0,583569823339857;0,004;-0,469565217391304;0,017
+am_rms_5a35;Ciclo completo;Velocidade de declínio;24;-0,515241862314042;0,003;-0,481739130434783;0,012
+ar_rms_5a35;Ciclo completo;Amplitude;24;-0,499137972640548;0,004;-0,482608695652174;0,021
+ar_rms_5a35;Ciclo completo;Duração do ciclo;24;0,353645568554436;0,223;0,227875630522826;0,34
+ar_rms_5a35;Ciclo completo;Duração do mínimo;24;0,421907485213856;0,054;0,34;0,152
+ar_rms_5a35;Ciclo completo;Duração de MinPre;24;0,136538672478808;0,235;0,0713043478260869;0,567
+ar_rms_5a35;Ciclo completo;Duração da ascensão;24;0,222610343078773;0,152;0,324347826086956;0,056
+ar_rms_5a35;Ciclo completo;Duração do máximo;24;0,176990109689464;0,402;0,0991304347826087;0,552
+ar_rms_5a35;Ciclo completo;Duração do declínio;24;0,0991785639097107;0,528;0,0678260869565217;0,678
+ar_rms_5a35;Ciclo completo;Duração de MinPos;24;-0,0375213698031414;0,891;-0,108695652173913;0,647
+ar_rms_5a35;Ciclo completo;Velocidade de ascensão;24;-0,57182826807203;0,006;-0,482608695652174;0,014
+ar_rms_5a35;Ciclo completo;Velocidade de declínio;24;-0,506312089434872;0,003;-0,467826086956522;0,013
+al_rms_5a35;Ciclo completo;Amplitude;24;-0,447747958029117;0,009;-0,311304347826087;0,215
+al_rms_5a35;Ciclo completo;Duração do ciclo;24;0,433485304789254;0,142;0,257447277231895;0,313
+al_rms_5a35;Ciclo completo;Duração do mínimo;24;0,390366246152884;0,09;0,259130434782609;0,335
+al_rms_5a35;Ciclo completo;Duração de MinPre;24;0,0692028401169483;0,561;0,0130434782608696;0,925
+al_rms_5a35;Ciclo completo;Duração da ascensão;24;0,330423436193552;0,02;0,384347826086956;0,034
+al_rms_5a35;Ciclo completo;Duração do máximo;24;0,153232375562068;0,512;-0,0373913043478261;0,818
+al_rms_5a35;Ciclo completo;Duração do declínio;24;0,183783774946984;0,192;0,228695652173913;0,091
+al_rms_5a35;Ciclo completo;Duração de MinPos;24;-0,0446174221181395;0,9;-0,12695652173913;0,621
+al_rms_5a35;Ciclo completo;Velocidade de ascensão;24;-0,622247694783879;0,001;-0,434782608695652;0,04
+al_rms_5a35;Ciclo completo;Velocidade de declínio;24;-0,541927272826973;0,002;-0,459130434782609;0,009
+at_rms_5a35;Ciclo completo;Amplitude;24;-0,497406945424524;0,004;-0,439130434782609;0,042
+at_rms_5a35;Ciclo completo;Duração do ciclo;24;0,374209643433529;0,206;0,247010225452223;0,304
+at_rms_5a35;Ciclo completo;Duração do mínimo;24;0,423621968369098;0,055;0,333913043478261;0,167
+at_rms_5a35;Ciclo completo;Duração de MinPre;24;0,129825367141584;0,259;0,0321739130434783;0,786
+at_rms_5a35;Ciclo completo;Duração da ascensão;24;0,249221853468245;0,081;0,35304347826087;0,029
+at_rms_5a35;Ciclo completo;Duração do máximo;24;0,173107331430326;0,425;0,0452173913043478;0,771
+at_rms_5a35;Ciclo completo;Duração do declínio;24;0,114859637480587;0,444;0,118260869565217;0,433
+at_rms_5a35;Ciclo completo;Duração de MinPos;24;-0,0391477440328233;0,9;-0,0860869565217391;0,711
+at_rms_5a35;Ciclo completo;Velocidade de ascensão;24;-0,590592793046807;0,002;-0,48;0,015
+at_rms_5a35;Ciclo completo;Velocidade de declínio;24;-0,520584533911639;0,003;-0,464347826086956;0,013
+al_equador_assinada_5a35;Ciclo completo;Amplitude;24;-0,436352766309964;0,011;-0,312173913043478;0,201
+al_equador_assinada_5a35;Ciclo completo;Duração do ciclo;24;0,449149871343663;0,132;0,269188960484025;0,284
+al_equador_assinada_5a35;Ciclo completo;Duração do mínimo;24;0,375211073763454;0,12;0,271304347826087;0,3
+al_equador_assinada_5a35;Ciclo completo;Duração de MinPre;24;0,0681783170104188;0,59;0,00260869565217391;0,982
+al_equador_assinada_5a35;Ciclo completo;Duração da ascensão;24;0,331612996687155;0,018;0,392173913043478;0,034
+al_equador_assinada_5a35;Ciclo completo;Duração do máximo;24;0,148765240507863;0,51;-0,0513043478260869;0,775
+al_equador_assinada_5a35;Ciclo completo;Duração do declínio;24;0,202238144538247;0,144;0,26;0,075
+al_equador_assinada_5a35;Ciclo completo;Duração de MinPos;24;-0,040047230603061;0,909;-0,124347826086957;0,648
+al_equador_assinada_5a35;Ciclo completo;Velocidade de ascensão;24;-0,619303939730269;0,001;-0,424347826086956;0,046
+al_equador_assinada_5a35;Ciclo completo;Velocidade de declínio;24;-0,555471589978887;0,003;-0,465217391304348;0,023

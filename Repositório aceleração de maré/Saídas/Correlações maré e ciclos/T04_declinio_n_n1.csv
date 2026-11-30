@@ -1,0 +1,16 @@
+﻿grandeza;janela em n;parâmetro em n+1;n;r_Pearson;p_Pearson_deslocamento_MC999;rho_Spearman;p_Spearman_deslocamento_MC999
+am_rms_5a35;Declínio;Amplitude;23;0,511253124174835;0,001;0,444664031620553;0,013
+am_rms_5a35;Declínio;Duração do ciclo;23;-0,621720582813802;0,011;-0,587595767876566;0,033
+am_rms_5a35;Declínio;Velocidade de ascensão;23;0,533928428152982;0,001;0,442687747035573;0,014
+ar_rms_5a35;Declínio;Amplitude;23;0,517037012947529;0,001;0,449604743083004;0,013
+ar_rms_5a35;Declínio;Duração do ciclo;23;-0,6181887528843;0,011;-0,578700289473052;0,039
+ar_rms_5a35;Declínio;Velocidade de ascensão;23;0,536819971268903;0,001;0,447628458498024;0,012
+al_rms_5a35;Declínio;Amplitude;23;0,435888467594195;0,004;0,305335968379447;0,221
+al_rms_5a35;Declínio;Duração do ciclo;23;-0,630608698935607;0,008;-0,592043507078323;0,025
+al_rms_5a35;Declínio;Velocidade de ascensão;23;0,482319181934349;0,009;0,338932806324111;0,128
+at_rms_5a35;Declínio;Amplitude;23;0,506944262074774;0,001;0,435770750988142;0,017
+at_rms_5a35;Declínio;Duração do ciclo;23;-0,623750691143847;0,01;-0,584630608408728;0,036
+at_rms_5a35;Declínio;Velocidade de ascensão;23;0,531536422002607;0,001;0,429841897233202;0,017
+al_equador_assinada_5a35;Declínio;Amplitude;23;0,392647087233201;0,017;0,286561264822134;0,253
+al_equador_assinada_5a35;Declínio;Duração do ciclo;23;-0,605552153036683;0,016;-0,588584154365846;0,027
+al_equador_assinada_5a35;Declínio;Velocidade de ascensão;23;0,442743540812898;0,031;0,348814229249012;0,108
