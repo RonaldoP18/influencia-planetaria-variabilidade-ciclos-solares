@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-10-31T01:20:24.997804+00:00",
+  "flare_source": "https://data.ngdc.noaa.gov/platforms/solar-space-observing-satellites/goes/multi/l2/data/xrsf-l2-flrpt_science/csv/sci_xrsf-l2-flrpt_geo_s19950103_e20261027_v1-0-1.csv",
+  "flare_source_sha256": "ee8397f806d1be18c15090aa90cf80051f60d56da8245b6d65e404a7c5dc8522",
+  "flare_rows": 80216,
+  "flare_first_date": "1996-01-03",
+  "flare_last_date": "2026-10-27",
+  "cme_source": "https://cdaw.gsfc.nasa.gov/CME_list/UNIVERSAL_ver2/text_ver/univ_all.txt",
+  "cme_source_sha256": "68dcf21033fb561c9a6d520b8a844894cb3b78b7c10f0dfc7ca53393080d8da8",
+  "cme_rows": 43439,
+  "cme_first_date": "1996-01-11",
+  "cme_last_date": "2026-08-31",
+  "score_thresholds_km_s": {
+    "S": "<500",
+    "C": "500-999",
+    "O": "1000-1999",
+    "R": "2000-2999",
+    "ER": ">=3000"
+  }
+}
