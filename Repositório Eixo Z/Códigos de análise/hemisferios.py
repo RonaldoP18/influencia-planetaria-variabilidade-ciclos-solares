@@ -3,8 +3,6 @@ Autor: Ronaldo Coelho Pereira — pesquisador e estudante de mestrado.
 Instituição: Universidade Federal do Rio Grande do Norte (UFRN).
 Programa: Programa de Pós-Graduação em Engenharia Aeroespacial (PPGEA).
 Dissertação: Uma investigação sobre a influência planetária na variabilidade dos ciclos solares.
-Orientador: Prof. Dr. José Henrique Fernandez.
-Coorientador: Prof. Dr. Filipe Emanuel Vieira Taveiros.
 Objetivo: Calcular a concordância entre a dominância hemisférica e o indicador F(t)=-z(t).
 Método: SHD/SHE mensais e alisadas na fonte; comparação simultânea de sinais; 999 substitutas de N-S; cortes N+S>0 e N+S>=10; teste unilateral.
 Uso de IA: ChatGPT e Codex, da OpenAI (GPT-6.1 Sol), no desenvolvimento e na revisão das rotinas.
