@@ -2,8 +2,6 @@
 Autor: Ronaldo Coelho Pereira — pesquisador e estudante de mestrado.
 Instituição: Universidade Federal do Rio Grande do Norte (UFRN).
 Programa: Programa de Pós-Graduação em Engenharia Aeroespacial (PPGEA).
-Dissertação: Uma investigação sobre a influência planetária na variabilidade dos ciclos solares.
-Orientador: Prof. Dr. José Henrique Fernandez.
 Coorientador: Prof. Dr. Filipe Emanuel Vieira Taveiros.
 Método: efemérides DE440/DE441, filtragem e alinhamento solar; Fourier;
 coerência wavelet com 999 substitutas; concordância hemisférica; exportação.
