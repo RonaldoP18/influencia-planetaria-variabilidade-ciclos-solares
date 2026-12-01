@@ -116,6 +116,6 @@ ChatGPT e Codex, da OpenAI (GPT-6.1 Sol), foram utilizados como apoio no desenvo
 
 ## Referência da dissertação
 
-PEREIRA, Ronaldo Coelho. **Uma investigação sobre a influência planetária na variabilidade dos ciclos solares**. 2026. Dissertação (Mestrado em Engenharia Aeroespacial) — Universidade Federal do Rio Grande do Norte, Natal, 2026.
+PEREIRA, R. C. Uma investigação sobre a influência planetária na variabilidade dos ciclos solares. 2026. 122 p. Dissertação (Mestrado em Engenharia Aeroespacial) — Programa de Pós-Graduação em Engenharia Aeroespacial, Universidade Federal do Rio Grande do Norte, Natal/RN, 2026.
 
 Ao utilizar os códigos, os dados preparados ou os resultados, cite a dissertação e as fontes originais dos dados, identificadas nos READMEs de cada conjunto.
